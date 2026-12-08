@@ -70,7 +70,7 @@ Wireshark • Nmap • Burp Suite • Autopsy • IDA Pro • OSINT Framework
   <a href="https://github.com/lucixsherry06">
     <img src="https://skillicons.dev/icons?i=github" />
   </a>
-  <a href="https://linkedin.com/in/lucixsherry06">
+  <a href="https://www.linkedin.com/in/ali-shaheryar06">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
 </p>
